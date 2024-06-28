@@ -46,3 +46,5 @@ When clicking on a radar contact, Detailed Info about specified contact is show 
 * Distance from Radar Center
 * Civilian/ NATO type Military/Non NATO Type Military
 
+
+
