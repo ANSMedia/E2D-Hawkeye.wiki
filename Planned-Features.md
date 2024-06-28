@@ -1,4 +1,4 @@
-# Features we are confident will be implemented\
+# Features we are confident will be implemented
 These are Features that we know it is possible to implement and are planning to implement
 ## Cockpit
 * Cockpit should look as close as possible to real aircraft with minor tweaks for addition of gtn and integration of base sim G3X Touch avionics
