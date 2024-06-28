@@ -41,9 +41,11 @@ When clicking on a radar contact, Detailed Info about specified contact is show 
 * Username (player traffic)/Flight number (npc traffic) aswell as ICAO code
 * Callsign and Tail number
 * Aircraft type name and Livery Details
-* Airspeed: Groundspeed IAS for both actual and relative to radar aircraft. 
+* Airspeed: Groundspeed IAS for both actual and relative to radar aircraft. \
 * Heading
-* Distance from Radar Center
+* Altitude: AGL and Indicated. 
+* Vertical Speed
+* Distance from Radar Center and bearing
 * Civilian/ NATO type Military/Non NATO Type Military
 
 
