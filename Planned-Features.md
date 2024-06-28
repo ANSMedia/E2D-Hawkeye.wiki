@@ -13,11 +13,13 @@ Featuring
 * Marker Labeled with altitude of contact (E.g FL250).
 
 ## Full Compatability with our carrier and as many other carriers as possible
-
+Any incompatibilities will improve over time as we find issues and resolutions to them.
 ## Multiple Liveries
+Multiple Liveries Planned. Currently have 2 US and 1 French navy Texture
 
 ## Paintkit
+This will Be available for free once the addon is released on fs.to
 
 # Features that will possibly be implemented
-
+## Possible Radar Features
 
