@@ -21,7 +21,7 @@ Multiple Liveries Planned. Currently have 2 US and 1 French navy Texture
 ## Paintkit
 This will Be available for free once the addon is released on fs.to
 
-# Features we ar less confident will be implemented
+# Features we are less confident will be implemented
 Features we think can be implemented but are unsure whether they are fully possible or whether they will cause performance or visual issues.
 
 ## Possible Radar Features
