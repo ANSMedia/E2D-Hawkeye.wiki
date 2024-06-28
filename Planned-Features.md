@@ -39,7 +39,10 @@ Options to enable labels for markers showing:
 ### Interactable Radar Markers
 When clicking on a radar contact, Detailed Info about specified contact is show in sidebar. Potential info:
 * Username (player traffic)/Flight number (npc traffic) aswell as ICAO code
-* Airspeed: Both Groundspeed and IAS 
+* Callsign and Tail number
+* Aircraft type name and Livery Details
+* Airspeed: Groundspeed IAS for both actual and relative to radar aircraft. 
 * Heading
 * Distance from Radar Center
-* 
+* Civilian/ NATO type Military/Non NATO Type Military
+
