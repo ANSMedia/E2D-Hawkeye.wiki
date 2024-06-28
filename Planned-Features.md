@@ -1,4 +1,5 @@
-# Features we are confident will be implemented
+# Features we are confident will be implemented\
+These are Features that we know it is possible to implement and are planning to implement
 ## Cockpit
 * Cockpit should look as close as possible to real aircraft with minor tweaks for addition of gtn and integration of base sim G3X Touch avionics
 * All Cockpit levers dials and buttons that are needed for operation of aircraft interactable
@@ -20,6 +21,25 @@ Multiple Liveries Planned. Currently have 2 US and 1 French navy Texture
 ## Paintkit
 This will Be available for free once the addon is released on fs.to
 
-# Features that will possibly be implemented
+# Features we ar less confident will be implemented
+Features we think can be implemented but are unsure whether they are fully possible or whether they will cause performance or visual issues.
+
 ## Possible Radar Features
 
+### Changeable radar markers 
+
+Options to enable labels for markers showing:
+
+* Labels radar contact markers with Username (player traffic)/Flight number (npc traffic) aswell as ICAO code (e.g Jasseji/E2D)
+* Labels Radar contact with Airspeed (Groundspeed/IAS toggle)
+* Labels civilian ICAO Contacts in Grey
+* Labels military ICAO aircraft with different colour. (Blue-NATO, Red-non NATO) Current NATO and non-NATO types are differentiated aswell. (e.g. f-14 labeled as non nato as only in active service of Iran). 
+* Labels surface contacts also (ships)
+
+### Interactable Radar Markers
+When clicking on a radar contact, Detailed Info about specified contact is show in sidebar. Potential info:
+* Username (player traffic)/Flight number (npc traffic) aswell as ICAO code
+* Airspeed: Both Groundspeed and IAS 
+* Heading
+* Distance from Radar Center
+* 
