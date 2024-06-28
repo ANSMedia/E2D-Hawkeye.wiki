@@ -14,6 +14,10 @@ Featuring
 
 ## Full Compatability with our carrier and as many other carriers as possible
 
+## Multiple Liveries
+
+## Paintkit
+
 # Features that will possibly be implemented
 
 
